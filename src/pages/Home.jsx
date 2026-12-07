@@ -134,9 +134,9 @@ function Home({ onNavigate }) {
                   Asal nama KREADIKA
                 </p>
                 <p className="mt-2 font-display text-2xl font-bold tracking-tight text-kreadika-950 sm:text-3xl">
-                  <span className="text-terracotta">KREA</span>tif ·{" "}
-                  <span className="text-terracotta">AD</span>aptif · pend
-                  <span className="text-terracotta">IDIKA</span>n
+                  <span className="text-terracotta">KRE</span>atif ·{" "}
+                  <span className="text-terracotta">AD</span>aptif ·{" "}
+                  pendid<span className="text-terracotta">IKA</span>n
                 </p>
               </div>
             </div>

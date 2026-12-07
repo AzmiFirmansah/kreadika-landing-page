@@ -14,7 +14,7 @@ const IDENTITAS_SEMINAR = [
   },
   {
     label: "Akronim",
-    value: "KREAtif, ADaptif, pendIDIKAn",
+    value: "KREatif, ADaptif, pendidIKAn",
     note: "Tiga pilar pembentuk nama KREADIKA",
   },
   {
@@ -101,9 +101,9 @@ function Tentang({ onNavigate }) {
                 Asal nama
               </dt>
               <dd className="mt-1 font-display text-lg font-bold text-white">
-                <span className="text-amber-accent">KREA</span>tif ·{" "}
-                <span className="text-amber-accent">AD</span>aptif · pend
-                <span className="text-amber-accent">IDIKA</span>n
+                <span className="text-amber-accent">KRE</span>atif ·{" "}
+                <span className="text-amber-accent">AD</span>aptif ·{" "}
+                pendid<span className="text-amber-accent">IKA</span>n
               </dd>
             </div>
             <div className="pt-4">
